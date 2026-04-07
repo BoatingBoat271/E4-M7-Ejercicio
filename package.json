@@ -1,0 +1,13 @@
+
+{
+  "name": "e4-m7-transferencia-segura",
+  "version": "1.0.0",
+  "description": "Transaccion de transferencia bancaria segura con Node.js y PostgreSQL",
+  "main": "transferencia-segura.js",
+  "scripts": {
+    "transferencia": "node transferencia-segura.js"
+  },
+  "dependencies": {
+    "pg": "^8.11.3"
+  }
+}
